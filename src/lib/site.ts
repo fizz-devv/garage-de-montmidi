@@ -19,7 +19,7 @@ export const GARAGE = {
     count: 71,
   },
   legal: {
-    form: "SAS",
+    form: "SASU",
     founded: "2018",
     siren: "837 542 174",
     siret: "837 542 174 00011",

@@ -49,9 +49,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/images/atelier-hero.jpg",
-        width: 1200,
-        height: 900,
-        alt: "Atelier de mécanique automobile indépendant à Poitiers",
+        width: 1600,
+        height: 1052,
+        alt: "Mécanicien contrôlant la pression d'un pneu sur pont élévateur en atelier",
       },
     ],
   },

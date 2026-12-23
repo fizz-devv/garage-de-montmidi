@@ -18,6 +18,8 @@ const SERVICES = [
     icon: Settings,
     title: "Entretien & révision",
     badge: "Sur devis",
+    image: "/images/atelier-vidange.jpg",
+    alt: "Vidange et remplissage d'huile moteur en atelier",
     items: [
       "Vidange et remplacement des filtres",
       "Révision périodique",
@@ -28,6 +30,8 @@ const SERVICES = [
     icon: Wrench,
     title: "Mécanique générale",
     badge: "Diagnostic sur place",
+    image: "/images/atelier-outils.jpg",
+    alt: "Mécanicien choisissant une clé à douille dans la servante d'atelier",
     items: [
       "Recherche de panne et diagnostic",
       "Réparation mécanique toutes interventions courantes",
@@ -38,6 +42,8 @@ const SERVICES = [
     icon: Car,
     title: "Véhicules d'occasion",
     badge: "Sur demande",
+    image: "/images/atelier-roue.jpg",
+    alt: "Contrôle d'une roue automobile sur pont élévateur en atelier",
     items: [
       "Sélection et vente de véhicules automobiles légers",
       "Présentation sur place à Poitiers",
@@ -84,11 +90,11 @@ export default function PrestationsPage() {
         </div>
         <div className="relative h-44 overflow-hidden rounded-sm border border-steel-border lg:col-span-5 lg:h-48">
           <Image
-            src="/images/atelier-outils.jpg"
-            alt="Outillage de mécanique automobile rangé sur l'établi"
+            src="/images/atelier-hero.jpg"
+            alt="Mécanicien effectuant un contrôle pneumatique sur pont élévateur"
             fill
             sizes="(max-width: 1024px) 100vw, 40vw"
-            className="object-cover"
+            className="object-cover object-[42%_20%]"
           />
         </div>
       </section>
@@ -100,9 +106,18 @@ export default function PrestationsPage() {
           return (
             <article
               key={service.title}
-              className="flex flex-col justify-between rounded-sm border border-steel-border bg-white p-6"
+              className="flex flex-col overflow-hidden rounded-sm border border-steel-border bg-white"
             >
-              <div>
+              <div className="relative h-44 w-full overflow-hidden border-b border-steel-border bg-steel-light">
+                <Image
+                  src={service.image}
+                  alt={service.alt}
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover object-center"
+                />
+              </div>
+              <div className="flex flex-1 flex-col p-6">
                 <div className="flex items-center justify-between gap-2">
                   <span className="flex h-10 w-10 items-center justify-center rounded-sm bg-petrol-soft text-petrol">
                     <Icon className="h-5 w-5" aria-hidden="true" />

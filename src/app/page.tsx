@@ -66,55 +66,104 @@ export default function HomePage() {
           </div>
         </div>
 
-        <div className="relative min-h-[280px] overflow-hidden rounded-sm border border-steel-border bg-anthracite lg:col-span-6">
+        <div className="relative min-h-[280px] overflow-hidden rounded-sm border border-steel-border bg-anthracite sm:min-h-[340px] lg:col-span-6">
           <Image
             src="/images/atelier-hero.jpg"
-            alt="Poste de mécanique et pont élévateur dans l'atelier"
+            alt="Mécanicien contrôlant la pression des pneus d'un véhicule sur pont élévateur"
             fill
             priority
             sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover"
+            className="object-cover object-[42%_20%]"
           />
-          <div className="absolute bottom-3 left-3 rounded-sm bg-anthracite/85 px-3 py-1.5 font-mono text-[11px] uppercase tracking-wider text-white">
+          <div className="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-anthracite/65 to-transparent" />
+          <div className="absolute bottom-3 left-3 rounded-sm bg-anthracite/90 px-3 py-1.5 font-mono text-[11px] uppercase tracking-wider text-white">
             Atelier indépendant · Depuis {GARAGE.legal.founded}
           </div>
         </div>
       </section>
 
-      {/* Bloc 2 : Repères d'activité */}
+      {/* Bloc 2 : Repères d'activité en images */}
       <section className="mt-8 grid gap-4 md:grid-cols-3">
-        <div className="rounded-sm border border-steel-border bg-white p-6">
-          <Wrench className="h-5 w-5 text-petrol" aria-hidden="true" />
-          <h2 className="mt-4 font-display text-xl font-semibold uppercase tracking-wide text-anthracite">
-            Entretien & mécanique
-          </h2>
-          <p className="mt-2 text-sm leading-relaxed text-anthracite-muted">
-            Vidange, révision et réparations de mécanique générale. Diagnostic
-            sur place avant toute intervention.
-          </p>
-        </div>
+        <article className="overflow-hidden rounded-sm border border-steel-border bg-white">
+          <div className="relative h-44 w-full overflow-hidden border-b border-steel-border bg-steel-light">
+            <Image
+              src="/images/atelier-vidange.jpg"
+              alt="Vidange et mise à niveau d'huile moteur en atelier"
+              fill
+              sizes="(max-width: 768px) 100vw, 33vw"
+              className="object-cover object-center"
+            />
+          </div>
+          <div className="p-6">
+            <div className="flex items-center gap-2 text-petrol">
+              <Wrench className="h-4 w-4" aria-hidden="true" />
+              <span className="font-mono text-[11px] font-medium uppercase tracking-wider">
+                Entretien courant
+              </span>
+            </div>
+            <h2 className="mt-2 font-display text-xl font-semibold uppercase tracking-wide text-anthracite">
+              Entretien &amp; révision
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-anthracite-muted">
+              Vidange, filtres et contrôles périodiques. Devis clair établi sur
+              place avant intervention.
+            </p>
+          </div>
+        </article>
 
-        <div className="rounded-sm border border-steel-border bg-white p-6">
-          <Car className="h-5 w-5 text-copper" aria-hidden="true" />
-          <h2 className="mt-4 font-display text-xl font-semibold uppercase tracking-wide text-anthracite">
-            Véhicules d&apos;occasion
-          </h2>
-          <p className="mt-2 text-sm leading-relaxed text-anthracite-muted">
-            Achat et vente de véhicules d&apos;occasion. Disponibilités et
-            renseignements sur demande à l&apos;atelier.
-          </p>
-        </div>
+        <article className="overflow-hidden rounded-sm border border-steel-border bg-white">
+          <div className="relative h-44 w-full overflow-hidden border-b border-steel-border bg-steel-light">
+            <Image
+              src="/images/atelier-outils.jpg"
+              alt="Mécanicien sélectionnant ses clés à douilles pour une réparation"
+              fill
+              sizes="(max-width: 768px) 100vw, 33vw"
+              className="object-cover object-center"
+            />
+          </div>
+          <div className="p-6">
+            <div className="flex items-center gap-2 text-copper">
+              <Car className="h-4 w-4" aria-hidden="true" />
+              <span className="font-mono text-[11px] font-medium uppercase tracking-wider">
+                Atelier &amp; occasion
+              </span>
+            </div>
+            <h2 className="mt-2 font-display text-xl font-semibold uppercase tracking-wide text-anthracite">
+              Mécanique &amp; occasion
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-anthracite-muted">
+              Diagnostic et réparations courantes, ainsi que vente de véhicules
+              d&apos;occasion sur place à Poitiers.
+            </p>
+          </div>
+        </article>
 
-        <div className="rounded-sm border border-steel-border bg-white p-6">
-          <Clock className="h-5 w-5 text-petrol" aria-hidden="true" />
-          <h2 className="mt-4 font-display text-xl font-semibold uppercase tracking-wide text-anthracite">
-            Accueil 6 jours / 7
-          </h2>
-          <p className="mt-2 text-sm leading-relaxed text-anthracite-muted">
-            Ouvert du lundi au samedi de 09h00 à 12h00 et de 14h00 à 19h00.
-            Fermé le dimanche.
-          </p>
-        </div>
+        <article className="overflow-hidden rounded-sm border border-steel-border bg-white">
+          <div className="relative h-44 w-full overflow-hidden border-b border-steel-border bg-steel-light">
+            <Image
+              src="/images/atelier-roue.jpg"
+              alt="Mécanicien démontant une roue automobile sur pont en atelier"
+              fill
+              sizes="(max-width: 768px) 100vw, 33vw"
+              className="object-cover object-[50%_30%]"
+            />
+          </div>
+          <div className="p-6">
+            <div className="flex items-center gap-2 text-petrol">
+              <Clock className="h-4 w-4" aria-hidden="true" />
+              <span className="font-mono text-[11px] font-medium uppercase tracking-wider">
+                Horaires
+              </span>
+            </div>
+            <h2 className="mt-2 font-display text-xl font-semibold uppercase tracking-wide text-anthracite">
+              Accueil 6 jours / 7
+            </h2>
+            <p className="mt-2 text-sm leading-relaxed text-anthracite-muted">
+              Ouvert du lundi au samedi de 09h00 à 12h00 et de 14h00 à 19h00.
+              Fermé le dimanche.
+            </p>
+          </div>
+        </article>
       </section>
 
       {/* Bloc 3 : Accès rapide */}
